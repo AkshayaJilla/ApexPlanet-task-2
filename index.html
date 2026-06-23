@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEXPLANET INTERNSHIP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2>APEXPLANET</h2>
+        <div id="clock"></div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Contact Form -->
+        <section class="card">
+
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Your Name">
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter Your Email">
+
+                <button type="submit">
+                    Submit
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </section>
+
+        <!-- To-Do List -->
+        <section class="card">
+
+            <h2>To-Do List</h2>
+
+            <h3>
+                Total Tasks:
+                <span id="taskCount">0</span>
+            </h3>
+
+            <h3>
+                Completed:
+                <span id="completedCount">0</span>
+            </h3>
+
+            <div class="todo-box">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter Task">
+
+                <button onclick="addTask()">
+                    Add
+                </button>
+
+            </div>
+
+            <div class="task-buttons">
+
+                <button onclick="showCompletedTasks()">
+                    Completed Tasks
+                </button>
+
+                <button onclick="showAllTasks()">
+                    Show All
+                </button>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
